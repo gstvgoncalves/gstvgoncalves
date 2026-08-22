@@ -1,4 +1,4 @@
-![Header](./<img width="1700" height="460" alt="github-header-banner" src="https://github.com/user-attachments/assets/e7bac047-598a-4a27-886f-32b993cd04a9" />
+<img width="1700" height="460" alt="github-header-banner" src="https://github.com/user-attachments/assets/e7bac047-598a-4a27-886f-32b993cd04a9" />
 
 <!--
 **gstvgoncalves/gstvgoncalves** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
